@@ -1,6 +1,6 @@
 <div align="center">
 
-# steamidle
+<h1>🕹️ steamidle</h1>
 
 A three-file Node.js script that keeps a Steam session online, idles a fixed set of games and exposes a small health endpoint for hobby hosts.
 
